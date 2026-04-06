@@ -1,0 +1,10 @@
+filebeat.inputs:
+  - type: filestream
+    id: springboot-logs
+    enabled: true
+    paths:
+      - /logs/app.log
+
+output.logstash:
+  enabled: true
+  hosts: ["logstash:5044"]
